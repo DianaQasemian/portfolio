@@ -100,7 +100,7 @@ export const projects: ProjectItem[] = [
   {
     title: 'Siva Style',
     description:
-      'Designed and built a Persian fashion store from the ground up with WordPress, WooCommerce, Elementor, and the WoodMart theme, including product collections, AJAX product tabs, a wishlist, cart, and checkout. Used AI tools to create imagery for the website.',
+      'Designed and built a fashion store with WordPress and WoodMart, using AI-generated imagery.',
     tags: ['WordPress', 'WooCommerce', 'Elementor', 'WoodMart', 'AJAX'],
     url: 'https://www.sivastylle.ir/',
     urlLabel: 'sivastylle.ir',

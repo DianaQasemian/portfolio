@@ -17,7 +17,7 @@ export function ProjectsSection() {
         Selected Projects
       </h2>
 
-      <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
+      <div className="mt-6 grid auto-rows-fr grid-cols-1 gap-5 md:grid-cols-2">
         {projects.map((project) => (
           <Card
             key={project.title}
