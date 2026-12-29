@@ -101,9 +101,9 @@ export const projects: ProjectItem[] = [
   {
     title: 'Siva Style',
     description:
-      'Designed and customized a Persian fashion store with WordPress, WooCommerce, and Elementor, featuring product collections, promotional sections, AJAX product tabs, a wishlist, and cart and checkout pages.',
+      'Designed and built a Persian fashion store from the ground up with WordPress, WooCommerce, and Elementor, including product collections, AJAX product tabs, a wishlist, cart, and checkout. Used AI tools to create imagery for the website.',
     descriptionFa:
-      'طراحی و شخصی‌سازی فروشگاه پوشاک فارسی با وردپرس، ووکامرس و المنتور؛ شامل مجموعه‌های محصولات، بخش‌های تبلیغاتی، تب‌های آژاکس محصولات، علاقه‌مندی‌ها و صفحات سبد خرید و پرداخت.',
+      'طراحی و پیاده‌سازی فروشگاه پوشاک فارسی از ابتدا با وردپرس، ووکامرس و المنتور؛ شامل مجموعه‌های محصولات، تب‌های آژاکس محصولات، علاقه‌مندی‌ها، سبد خرید و پرداخت. تولید تصاویر سایت با استفاده از ابزارهای هوش مصنوعی.',
     tags: ['WordPress', 'WooCommerce', 'Elementor', 'AJAX'],
     url: 'https://www.sivastylle.ir/',
     urlLabel: 'sivastylle.ir',
