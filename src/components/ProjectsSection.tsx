@@ -17,7 +17,7 @@ export function ProjectsSection() {
         Selected Projects
       </h2>
 
-      <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
+      <div className="mt-6 grid auto-rows-fr grid-cols-1 gap-5 md:grid-cols-2">
         {projects.map((project) => (
           <Card
             key={project.title}
@@ -56,15 +56,6 @@ export function ProjectsSection() {
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   {project.description}
                 </p>
-                {project.descriptionFa && (
-                  <p
-                    lang="fa"
-                    dir="rtl"
-                    className="mt-3 text-sm leading-relaxed text-muted-foreground"
-                  >
-                    {project.descriptionFa}
-                  </p>
-                )}
               </CardContent>
             </div>
 
