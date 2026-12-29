@@ -11,6 +11,7 @@ export interface ExperienceItem {
 export interface ProjectItem {
   title: string
   description: string
+  descriptionFa?: string
   tags: string[]
   url?: string
   urlLabel?: string
@@ -96,6 +97,16 @@ export const projects: ProjectItem[] = [
     url: 'https://github.com/mirzaqasemi/jikjik-client',
     urlLabel: 'GitHub',
     featured: true,
+  },
+  {
+    title: 'Siva Style',
+    description:
+      'Designed and built a Persian fashion store from the ground up with WordPress, WooCommerce, Elementor, and the WoodMart theme, including product collections, AJAX product tabs, a wishlist, cart, and checkout. Used AI tools to create imagery for the website.',
+    descriptionFa:
+      'طراحی و پیاده‌سازی فروشگاه پوشاک فارسی از ابتدا با وردپرس، ووکامرس، المنتور و قالب وودمارت؛ شامل مجموعه‌های محصولات، تب‌های آژاکس محصولات، علاقه‌مندی‌ها، سبد خرید و پرداخت. تولید تصاویر سایت با استفاده از ابزارهای هوش مصنوعی.',
+    tags: ['WordPress', 'WooCommerce', 'Elementor', 'WoodMart', 'AJAX'],
+    url: 'https://www.sivastylle.ir/',
+    urlLabel: 'sivastylle.ir',
   },
   {
     title: 'Parnian Gallery Store',
