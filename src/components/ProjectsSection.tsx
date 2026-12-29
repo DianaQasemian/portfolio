@@ -56,6 +56,15 @@ export function ProjectsSection() {
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   {project.description}
                 </p>
+                {project.descriptionFa && (
+                  <p
+                    lang="fa"
+                    dir="rtl"
+                    className="mt-3 text-sm leading-relaxed text-muted-foreground"
+                  >
+                    {project.descriptionFa}
+                  </p>
+                )}
               </CardContent>
             </div>
 

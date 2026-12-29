@@ -11,6 +11,7 @@ export interface ExperienceItem {
 export interface ProjectItem {
   title: string
   description: string
+  descriptionFa?: string
   tags: string[]
   url?: string
   urlLabel?: string
@@ -96,6 +97,16 @@ export const projects: ProjectItem[] = [
     url: 'https://github.com/mirzaqasemi/jikjik-client',
     urlLabel: 'GitHub',
     featured: true,
+  },
+  {
+    title: 'Siva Style',
+    description:
+      'Designed and customized a Persian fashion store with WordPress, WooCommerce, and Elementor, featuring product collections, promotional sections, AJAX product tabs, a wishlist, and cart and checkout pages.',
+    descriptionFa:
+      'طراحی و شخصی‌سازی فروشگاه پوشاک فارسی با وردپرس، ووکامرس و المنتور؛ شامل مجموعه‌های محصولات، بخش‌های تبلیغاتی، تب‌های آژاکس محصولات، علاقه‌مندی‌ها و صفحات سبد خرید و پرداخت.',
+    tags: ['WordPress', 'WooCommerce', 'Elementor', 'AJAX'],
+    url: 'https://www.sivastylle.ir/',
+    urlLabel: 'sivastylle.ir',
   },
   {
     title: 'Parnian Gallery Store',
