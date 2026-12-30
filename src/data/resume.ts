@@ -93,8 +93,8 @@ export const projects: ProjectItem[] = [
     description:
       'Direct and group messaging with group creation and contacts; an online web app, installable PWA, and Android APK built with Capacitor.',
     tags: ['React', 'TypeScript', 'Matrix JS SDK', 'PWA', 'Capacitor'],
-    url: 'https://github.com/mirzaqasemi/jikjik-client',
-    urlLabel: 'GitHub',
+    url: 'https://mirzaqasemi.github.io/jikjik-client/',
+    urlLabel: 'LandingPage',
     featured: true,
   },
   {
