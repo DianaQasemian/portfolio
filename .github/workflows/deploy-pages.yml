@@ -34,6 +34,9 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
+      - name: Verify generated resume
+        run: npm run test:resume
+
       - name: Build production bundle
         run: npm run build
         env:
